@@ -11,6 +11,15 @@ birkaç model eğitip karşılaştırdım, sonra modellerin hangi özelliklere b
 Permutation Importance ile inceledim. Modelleri test sonucuna göre değil, eğitim verisindeki
 5 katlı çapraz doğrulamaya göre seçtim.
 
+**Yapılan problemler ve modeller:**
+
+| Modül | Problem | Veri | Modeller |
+|---|---|---|---|
+| 3 | Tabular sınıflandırma | Telco Customer Churn (7043 × 21) | Lojistik Regresyon, XGBoost, MLP (SMOTE'lu ve SMOTE'suz) |
+| 4 | Tabular regresyon | Used Car Price (4009 × 12) | Ridge, Lasso, Random Forest, MLP (log fiyat üzerinde) |
+
+**En iyi modeller:**
+
 | Modül | En iyi model | Ana sonuç |
 |---|---|---|
 | 3 – Sınıflandırma | XGBoost (eşik 0.35) | Test F1 0.622, Recall 0.706, PR-AUC 0.656 |
